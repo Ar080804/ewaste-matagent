@@ -1,0 +1,5 @@
+name,role,cost_inr_per_kg,min_temp_c,max_temp_c,ph_min,ph_max,hazard_level,source
+reagent_A,lixiviant,PLACEHOLDER_120,25,80,0,2,3,TODO
+reagent_B,oxidant,PLACEHOLDER_60,20,60,0,7,2,TODO
+reagent_C,lixiviant,PLACEHOLDER_900,20,40,9,11,5,TODO
+reagent_D,complexing_agent,PLACEHOLDER_300,30,70,6,9,1,TODO

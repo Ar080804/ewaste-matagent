@@ -1,0 +1,4 @@
+# Benchmark goals. Add 15-25, each checked by someone who knows the chemistry.
+- id: T01
+  goal: "Recover copper from crushed PCB fines"
+  reference_reagents: []   # TODO: expert answer with sources

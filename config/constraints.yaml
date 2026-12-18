@@ -1,0 +1,6 @@
+# Plant / lab limits. Edit together as a team; every number here is a decision, not a fact.
+max_reagent_cost_inr_per_kg: 500        # PLACEHOLDER
+temperature_c: {min: 20, max: 90}       # PLACEHOLDER
+ph: {min: 0, max: 14}
+max_hazard_level: 3                     # 1 = low ... 5 = severe (scale defined in data/README)
+banned_reagents: []                     # e.g. add reagents your lab cannot handle
