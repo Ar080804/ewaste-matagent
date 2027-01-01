@@ -71,4 +71,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). In short: one issue per task, one branch
 
 ## Status
 
-Early scaffold. See [docs/ROADMAP.md](docs/ROADMAP.md) for the task split.
+Early scaffold. Class dates and weekly plan: [docs/SCHEDULE.md](docs/SCHEDULE.md). Task split: [docs/ROADMAP.md](docs/ROADMAP.md).
